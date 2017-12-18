@@ -1,0 +1,1 @@
+Section that explain the different architectures

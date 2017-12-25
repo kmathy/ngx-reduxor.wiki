@@ -1,5 +1,6 @@
 # Update on the Structure
 
+```
 /**
  * core/
  *      services/
@@ -11,3 +12,4 @@
  *          app.router-serializer.ts
  *          ngrx-store.module.ts
  */
+```

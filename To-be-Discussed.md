@@ -13,3 +13,4 @@
  *          ngrx-store.module.ts
  */
 ```
+Let the possibility to the user to choose the right directory for services. Create a new option in config file?

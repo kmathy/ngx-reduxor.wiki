@@ -6,9 +6,19 @@
 [Improve import syntax](#improve-import-syntax)
 
 ***
-***
 
 ### Improve import syntax
-🚧 WIP 🚧
+Maybe you're tired to import your files like this:<br>
+`import {Something} from '../../../path/to/something';`
+
+You can find [an interesting article](https://medium.com/@tomastrajan/6-best-practices-pro-tips-for-angular-cli-better-developer-experience-7b328bc9db81) about best practices for your Angular app. For a convenient import syntax, just add the following in your `tsconfig.json`:
+```
+"paths": {
+   "@app/*": ["app/*"],
+   "@env/*": ["environments/*"]
+}
+```
+So, you just need to import your files like this:<br>
+`import { SomeService } from "@app/core"`
 ***
 

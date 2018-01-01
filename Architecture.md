@@ -16,5 +16,5 @@ This provides a more advanced structure to manage entities using Angular HTTP se
 You can find an example [here](https://github.com/kmathy/ngx-reduxor/tree/master/examples/crud)
 
 ## CRUD advanced
-If you choose CRUD, you will have the possibility to generate a @ngrx/entity. It is more advanced than the first one, and provide an esay way to manage the entity. You must use a **singular** name for the object.
+If you choose CRUD, you will have the possibility to generate a @ngrx/entity. It is more advanced than the first one, and provide an easy way to manage the entity. You must use a **singular** name for the object.
 You can find an example [here](https://github.com/kmathy/ngx-reduxor/tree/master/examples/crud-entity)
